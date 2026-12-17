@@ -1,0 +1,8 @@
+build/
+dist/
+*.exe
+*.zip
+*.spec
+__pycache__/
+*.log
+LEEME.txt
